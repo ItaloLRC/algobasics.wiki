@@ -94,8 +94,9 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 - `Como administrador eu gostaria de criar e editar tags de artigos`
 - `Como usuário eu gostaria de pesquisar artigos por tópico`
 - `Como usuário eu gostaria de ter acesso aos tópicos disponíveis`
+- `Como administrador eu gostaria de usar expressões matemáticas em LaTeX`
 
-**Histórias entregues:** `[4/6]`  
+**Histórias entregues:** `[5/7]`  
 **Transbordos:** `"Como usuário eu gostaria de pesquisar artigos por tópico" e "Como usuário eu gostaria de ter acesso aos tópicos disponíveis"`
 
 ---
@@ -108,8 +109,10 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 - `Como usuário eu gostaria de um melhor design na página de artigos`
 - `Como usuário eu gostaria de avaliar os artigos publicados`
 - `Como administrador eu gostaria de um sistema de cadastro/login`
+- `Como usuário eu gostaria de pesquisar artigos por tópico`
+- `Como usuário eu gostaria de ter acesso aos tópicos disponíveis`
 
-**Histórias entregues:** `[4/4]`  
+**Histórias entregues:** `[6/6]`  
 **Transbordos:** `Nenhum`
 
 ---
