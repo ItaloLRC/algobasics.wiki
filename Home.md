@@ -151,8 +151,6 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 | AB-9 | Envio de artigos por usuário | 8 | S4 |
 | AB-10 | Criar/Excluir/Editar arquivos | 5 | S2 |
 
-| `[AB-9+]` | `[histórias adicionais se houver]` | `[X]` | `[SX]` |
-
 ### Backlog Final
 
 | ID | História | Status | Observação |
