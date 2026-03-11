@@ -22,9 +22,7 @@ O **AlgoBasics** é uma plataforma web colaborativa para estudo de algoritmos e 
 
 | Integrante | Papel |
 |---|---|
-| `[SEU NOME]` | Product Owner + Desenvolvedor |
-| `[NOME]` | Desenvolvedor |
-| `[NOME]` | Desenvolvedor |
+| `[Ítalo Capuzzo]` | Product Owner + Desenvolvedor |
 
 > O papel de **Product Owner (PO)** foi exercido por `[SEU NOME]`, responsável pela priorização do backlog e validação das histórias a cada sprint.
 
@@ -35,7 +33,7 @@ O **AlgoBasics** é uma plataforma web colaborativa para estudo de algoritmos e 
 O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes práticas adotadas:
 
 - **Sprints** de duração fixa, com início e fim nas datas definidas pela disciplina
-- **Backlog** composto por histórias de usuário, quebradas em subtarefas com estimativa em story points (escala Fibonacci)
+- **Backlog** composto por histórias de usuário, quebradas em subtarefas com estimativa em story points
 - **Scrum board** com 3 colunas: *Itens Pendentes*, *Em Andamento*, *Concluídos*
 - **Cerimônias realizadas:** Sprint Planning, Sprint Review e Sprint Retrospective
 - **Ferramenta de gestão:** Jira Software (`https://pds-2025-2.atlassian.net/`)
@@ -48,16 +46,16 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 |---|---|
 | Data de kick-off | 19/12/2025 |
 | Total de sprints | 4 |
-| Total de histórias entregues | `[X]` |
-| Produtividade média (histórias/sprint) | `[X]` |
-| Total de story points entregues | `[X]` |
+| Total de histórias entregues | `[27]` |
+| Produtividade média (histórias/sprint) | `[6]` |
+| Total de story points entregues | `[92]` |
 
 ---
 
 ## 5. Sprints
 
 ### Sprint 1 — Ajustes Iniciais
-**Período:** `[data início]` a `[data fim]`
+**Período:** `[19/12/2025]` a `[06/02/2026]`
 
 **Histórias:**
 - Criação do repositório no GitHub
@@ -65,49 +63,56 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 - Definição final do escopo do sistema
 - Escrita e organização das histórias no backlog
 
-**Histórias entregues:** `[X/X]`  
-**Transbordos:** Nenhum / `[descrever se houver]`
+**Histórias entregues:** `[4/4]`  
+**Transbordos:** Nenhum
 
 ---
 
-### Sprint 2 — `[Tema do Sprint]`
-**Período:** `[data início]` a `[data fim]`
+### Sprint 2 — `[Desenvolvimento inicial]`
+**Período:** `[07/02/2026]` a `[20/02/2026]`
 
 **Histórias planejadas:**
-- `[História 1]`
-- `[História 2]`
-- `[História 3]`
+- `Como administrador eu gostaria de publicar artigos`
+- `Como administrador eu gostaria de excluir artigos`
+- `Como administrador eu gostaria de criar artigos`
+- `Como administrador eu gostaria de editar artigos`
+- `Como usuário eu gostaria de uma pagina inicial`
+- `Como administrador eu gostaria de publicar artigos`
+- `Como administrador eu gostaria de usar expressões matemáticas em LaTeX`
+- `Como usuário eu gostaria de visualizar a página de artigos`
 
-**Histórias entregues:** `[X/X]`  
-**Transbordos:** `[descrever ou "Nenhum"]`
-
-> 💡 *Dica: insira aqui um print do burndown chart do Jira para esta sprint.*
+**Histórias entregues:** `[7/8]`  
+**Transbordos:** `"Como administrador eu gostaria de usar expressões matemáticas em LaTeX"`
 
 ---
 
-### Sprint 3 — `[Tema do Sprint]`
-**Período:** `[data início]` a `[data fim]`
+### Sprint 3 — `[Desenvolvimento intermediário]`
+**Período:** `[21/02/2026]` a `[02/03/2026]`
 
 **Histórias planejadas:**
-- `[História 1]`
-- `[História 2]`
-- `[História 3]`
+- `Como administrador eu gostaria que os artigos publicados fiquem salvos`
+- `Como usuário eu gostaria de uma pagina inicial com artigos`
+- `Como administrador eu gostaria de um banco de dados`
+- `Como administrador eu gostaria de criar e editar tags de artigos`
+- `Como usuário eu gostaria de pesquisar artigos por tópico`
+- `Como usuário eu gostaria de ter acesso aos tópicos disponíveis`
 
-**Histórias entregues:** `[X/X]`  
-**Transbordos:** `[descrever ou "Nenhum"]`
+**Histórias entregues:** `[4/6]`  
+**Transbordos:** `"Como usuário eu gostaria de pesquisar artigos por tópico" e "Como usuário eu gostaria de ter acesso aos tópicos disponíveis"`
 
 ---
 
-### Sprint 4 — `[Tema do Sprint]`
-**Período:** `[data início]` a `[data fim]`
+### Sprint 4 — `[Desenvolvimento final]`
+**Período:** `[03/03/2026]` a `[11/03/2026]`
 
 **Histórias planejadas:**
-- `[História 1]`
-- `[História 2]`
-- `[História 3]`
+- `Como usuário eu gostaria de pesquisar artigos por tópico`
+- `Como usuário eu gostaria de um melhor design na página de artigos`
+- `Como usuário eu gostaria de avaliar os artigos publicados`
+- `Como administrador eu gostaria de um sistema de cadastro/login`
 
-**Histórias entregues:** `[X/X]`  
-**Transbordos:** `[descrever ou "Nenhum"]`
+**Histórias entregues:** `[4/4]`  
+**Transbordos:** `Nenhum`
 
 ---
 
@@ -124,7 +129,10 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 | AB-5 | Sistema de tags e filtro por tópico | 5 | S2 |
 | AB-6 | Cadastro e login de usuários | 8 | S3 |
 | AB-7 | Upvote em artigos | 3 | S3 |
-| AB-8 | Seção de comentários nos artigos | 5 | S4 |
+| AB-8 | Seção de comentários nos artigos | 6 | S4 |
+| AB-9 | Envio de artigos por usuário | 8 | S4 |
+| AB-10 | Criar/Excluir/Editar arquivos | 5 | S2 |
+
 | `[AB-9+]` | `[histórias adicionais se houver]` | `[X]` | `[SX]` |
 
 ### Backlog Final
@@ -138,23 +146,23 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 | AB-5 | Sistema de tags e filtro por tópico | ✅ Entregue | — |
 | AB-6 | Cadastro e login de usuários | ✅ Entregue | — |
 | AB-7 | Upvote em artigos | ✅ Entregue | — |
-| AB-8 | Seção de comentários nos artigos | ✅ Entregue | — |
+| AB-8 | Seção de comentários nos artigos | Não Entregue | — |
+| AB-9 | Envio de artigos por usuário | Não Entregue | — |
+| AB-10 | Criar/Excluir/Editar arquivos | ✅ Entregue | — |
 
-> O que foi planejado inicialmente foi **totalmente executado**. Não houve histórias abandonadas ao longo do projeto. `[ajuste se necessário]`
+> A maioria do planejado inicialmente foi executado. Houve apenas 2 histórias abandonadas ao longo do projeto.
 
 ---
 
 ## 7. Discussão sobre Transbordos
+ 
+Durante o Sprint `2`, a história `"Como administrador eu gostaria de usar expressões matemáticas em LaTeX"` não foi finalizada dentro do prazo devido a complicações no desenvolvimento. A história foi transferida para o Sprint `[3]` e entregue sem maiores impactos.
 
-`[Se não houve transbordos:]`  
-Não ocorreram transbordos ao longo do projeto. Todas as histórias foram entregues dentro dos sprints em que foram planejadas.
-
-`[Se houve transbordos, descreva:]`  
-Durante o Sprint `[X]`, a história `[Y]` não foi finalizada dentro do prazo devido a `[motivo]`. A história foi transferida para o Sprint `[X+1]` e entregue sem maiores impactos.
+Durante o Sprint `3`, as histórias `"Como usuário eu gostaria de pesquisar artigos por tópico" e "Como usuário eu gostaria de ter acesso aos tópicos disponíveis"` não foram finalizadas dentro do prazo devido a complicações no desenvolvimento. A história foi transferida para o Sprint `[4]` e entregue sem maiores impactos.
 
 ---
 
 ## 8. Repositório
 
-- **GitHub:** `[URL do repositório]`
+- **GitHub:** `https://github.com/ItaloLRC/algobasics`
 - **Jira:** `https://pds-2025-2.atlassian.net/`
