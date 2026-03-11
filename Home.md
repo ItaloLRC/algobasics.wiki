@@ -140,16 +140,16 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 
 | ID | História | Story Points | Sprint |
 |---|---|---|---|
-| AB-1 | Configuração do repositório e ambiente | 2 | S1 |
+| AB-1 | Configuração do repositório e ambiente | 1 | S1 |
 | AB-2 | Definição de tecnologias | 1 | S1 |
-| AB-3 | Listagem de artigos por tópico | 5 | S2 |
-| AB-4 | Página individual de artigo com LaTeX | 3 | S2 |
-| AB-5 | Sistema de tags e filtro por tópico | 5 | S2 |
-| AB-6 | Cadastro e login de usuários | 8 | S3 |
-| AB-7 | Upvote em artigos | 3 | S3 |
+| AB-3 | Listagem de artigos por tópico | 3 | S2 |
+| AB-4 | Página individual de artigo com LaTeX | 2 | S2 |
+| AB-5 | Sistema de tags e filtro por tópico | 4 | S2 |
+| AB-6 | Cadastro e login de usuários | 5 | S3 |
+| AB-7 | Upvote em artigos | 2 | S3 |
 | AB-8 | Seção de comentários nos artigos | 6 | S4 |
 | AB-9 | Envio de artigos por usuário | 8 | S4 |
-| AB-10 | Criar/Excluir/Editar arquivos | 5 | S2 |
+| AB-10 | Criar/Excluir/Editar arquivos | 2 | S2 |
 
 ### Backlog Final
 
