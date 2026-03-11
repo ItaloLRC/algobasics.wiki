@@ -24,8 +24,6 @@ O **AlgoBasics** é uma plataforma web colaborativa para estudo de algoritmos e 
 |---|---|
 | `[Ítalo Capuzzo]` | Product Owner + Desenvolvedor |
 
-> O papel de **Product Owner (PO)** foi exercido por `[SEU NOME]`, responsável pela priorização do backlog e validação das histórias a cada sprint.
-
 ---
 
 ## 3. Metodologia
@@ -46,9 +44,9 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 |---|---|
 | Data de kick-off | 19/12/2025 |
 | Total de sprints | 4 |
-| Total de histórias entregues | `[27]` |
-| Produtividade média (histórias/sprint) | `[6]` |
-| Total de story points entregues | `[92]` |
+| Total de histórias entregues | `[22]` |
+| Produtividade média (histórias/sprint) | `[5]` |
+| Total de story points entregues | `[71]` |
 
 ---
 
