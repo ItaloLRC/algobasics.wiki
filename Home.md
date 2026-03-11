@@ -46,7 +46,7 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 | Total de sprints | 4 |
 | Total de histórias entregues | `[22]` |
 | Produtividade média (histórias/sprint) | `[5]` |
-| Total de story points entregues | `[71]` |
+| Total de story points entregues | `[47]` |
 
 ---
 
@@ -143,7 +143,7 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 | AB-1 | Configuração do repositório e ambiente | 2 | S1 |
 | AB-2 | Definição de tecnologias | 1 | S1 |
 | AB-3 | Listagem de artigos por tópico | 5 | S2 |
-| AB-4 | Página individual de artigo com LaTeX | 8 | S2 |
+| AB-4 | Página individual de artigo com LaTeX | 3 | S2 |
 | AB-5 | Sistema de tags e filtro por tópico | 5 | S2 |
 | AB-6 | Cadastro e login de usuários | 8 | S3 |
 | AB-7 | Upvote em artigos | 3 | S3 |
