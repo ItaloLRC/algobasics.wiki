@@ -64,6 +64,9 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 **Histórias entregues:** `[4/4]`  
 **Transbordos:** Nenhum
 
+<img width="1584" height="503" alt="{766D2AE9-4EF0-49DD-A2B0-55B2ACC110FE}" src="https://github.com/user-attachments/assets/0dff4128-b95f-475d-8b30-0929a0506726" />
+
+
 ---
 
 ### Sprint 2 — `[Desenvolvimento inicial]`
@@ -82,6 +85,9 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 **Histórias entregues:** `[7/8]`  
 **Transbordos:** `"Como administrador eu gostaria de usar expressões matemáticas em LaTeX"`
 
+<img width="1642" height="566" alt="{188A297A-EFC2-44A8-96E2-3650FE4EA790}" src="https://github.com/user-attachments/assets/227795a4-9251-40ee-92b0-61830a69a1c7" />
+
+
 ---
 
 ### Sprint 3 — `[Desenvolvimento intermediário]`
@@ -99,6 +105,9 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 **Histórias entregues:** `[5/7]`  
 **Transbordos:** `"Como usuário eu gostaria de pesquisar artigos por tópico" e "Como usuário eu gostaria de ter acesso aos tópicos disponíveis"`
 
+<img width="1641" height="587" alt="{D3FA971B-1D1D-4FDE-B032-C463E5B86146}" src="https://github.com/user-attachments/assets/f42eddab-dae2-49df-acf4-1e3f94a848ba" />
+
+
 ---
 
 ### Sprint 4 — `[Desenvolvimento final]`
@@ -114,6 +123,9 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 
 **Histórias entregues:** `[6/6]`  
 **Transbordos:** `Nenhum`
+
+<img width="1620" height="560" alt="{E669BE58-C862-47B2-97A9-F768F66A42F7}" src="https://github.com/user-attachments/assets/9b0a18b6-dcc3-477f-bc93-4a8cd4b49cf6" />
+
 
 ---
 
