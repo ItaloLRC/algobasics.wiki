@@ -199,7 +199,7 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 
 ---
 
-## 7. Repositório
+## 8. Repositório
 
 - **GitHub:** `https://github.com/ItaloLRC/algobasics`
 - **Jira:** `https://pds-2025-2.atlassian.net/`
