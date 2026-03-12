@@ -45,7 +45,7 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 | Data de kick-off | 19/12/2025 |
 | Total de sprints | 4 |
 | Total de histórias entregues | `[22]` |
-| Produtividade média (histórias/sprint) | `[3]` |
+| Produtividade média (histórias/sprint) | `[5]` |
 | Total de story points entregues | `[47]` |
 
 ---
