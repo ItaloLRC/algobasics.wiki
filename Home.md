@@ -172,19 +172,19 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 ## 7. Apresentação do Software
 
 - Página inicial
-<img width="1920" height="906" alt="{E19ACCD8-C2C8-44BB-81AF-1524A533ABC0}" src="https://github.com/user-attachments/assets/ec06f4a0-62de-4e8c-aad0-a03eb9fbec56" />
+<img width="811" height="903" alt="{879E9A7A-FFC7-4278-BF72-F5A6DF496605}" src="https://github.com/user-attachments/assets/17534a8b-16cf-423b-8dcf-9b0e556c5320" />
 
 
 - Sessão de artigos
-<img width="1919" height="903" alt="{9F9AC63E-BC93-493C-B3B4-08385547C5EB}" src="https://github.com/user-attachments/assets/53315eee-b094-4fec-b82c-131f9c7e730f" />
+<img width="865" height="904" alt="{08A60A27-A25C-4BD3-B6DC-2DAE6A0184E7}" src="https://github.com/user-attachments/assets/4d3870ee-d7b8-435f-a704-4cfcae3f08aa" />
 
 
 - Artigo com LaTex
-<img width="1920" height="907" alt="{4E081B94-71C0-45E8-BF1F-1006A1AE9462}" src="https://github.com/user-attachments/assets/263976ff-5331-44e4-a114-a996e30ae9c6" />
+<img width="787" height="904" alt="{9627AB89-379E-4BF2-B193-91921E6EBE9C}" src="https://github.com/user-attachments/assets/b7b3bb9f-70e1-4d95-ac73-cf241d7835a4" />
 
 
 - Filtragem por Tag
-<img width="1920" height="903" alt="{7538CF8E-E3A1-4C40-910F-310E8834B0D6}" src="https://github.com/user-attachments/assets/a8b9fd0d-0758-4ce1-8265-de4c093db692" />
+<img width="811" height="907" alt="{46A116D3-0321-48C4-950C-410852280D0F}" src="https://github.com/user-attachments/assets/208dbbdc-1184-44db-a467-23012abd5f76" />
 
 
 - Página de Login/Cadastro
@@ -192,7 +192,9 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 
 
 - Sistema de UpVote
-<img width="1920" height="906" alt="{E5480824-243E-49DE-B220-22EDD170A860}" src="https://github.com/user-attachments/assets/e51da5cd-662f-47ae-9a8a-501c95200bb0" />
+<img width="177" height="69" alt="{6FD4519A-B1EA-4FC3-9D82-F15C17528A4F}" src="https://github.com/user-attachments/assets/4b392571-7ab2-4240-8a57-7d5b2a307bf9" />
+<img width="228" height="85" alt="{75780204-50A6-48F2-961E-B20510EB8DFD}" src="https://github.com/user-attachments/assets/da7df9a3-c655-409e-89a3-e421bb31d5d9" />
+<img width="276" height="92" alt="{AA85FF4A-8716-42C6-B3CE-03AA898F60EB}" src="https://github.com/user-attachments/assets/7221fc84-cc83-42db-8c91-f4113eb6159c" />
 
 
 ---
