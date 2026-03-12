@@ -8,7 +8,7 @@
 
 ## 1. Descrição do Sistema
 
-O **AlgoBasics** é uma plataforma web colaborativa para estudo de algoritmos e estruturas de dados (DSA), inspirada no CP-Algorithms. O sistema permite que usuários leiam artigos técnicos com suporte a LaTeX e Markdown, filtrem conteúdo por tópico, votem nos artigos mais úteis e comentem com soluções e dúvidas.
+O **AlgoBasics** é uma plataforma web colaborativa para estudo de algoritmos e estruturas de dados (DSA), inspirada no CP-Algorithms. O sistema permite que usuários leiam artigos técnicos com suporte a LaTeX e Markdown, filtrem conteúdo por tópico e votem nos artigos mais úteis.
 
 **Tecnologias utilizadas:**
 - Backend: Python + Django + Django REST Framework
