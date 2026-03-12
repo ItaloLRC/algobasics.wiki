@@ -170,15 +170,7 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 
 ---
 
-## 7. Discussão sobre Transbordos
- 
-Durante o Sprint `2`, a história `"Como administrador eu gostaria de usar expressões matemáticas em LaTeX"` não foi finalizada dentro do prazo devido a complicações no desenvolvimento. A história foi transferida para o Sprint `[3]` e entregue sem maiores impactos.
-
-Durante o Sprint `3`, as histórias `"Como usuário eu gostaria de pesquisar artigos por tópico" e "Como usuário eu gostaria de ter acesso aos tópicos disponíveis"` não foram finalizadas dentro do prazo devido a complicações no desenvolvimento. A história foi transferida para o Sprint `[4]` e entregue sem maiores impactos.
-
----
-
-## 8. Repositório
+## 7. Repositório
 
 - **GitHub:** `https://github.com/ItaloLRC/algobasics`
 - **Jira:** `https://pds-2025-2.atlassian.net/`
