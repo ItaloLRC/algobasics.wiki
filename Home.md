@@ -169,6 +169,33 @@ O projeto foi desenvolvido seguindo o framework **Scrum**, com as seguintes prá
 > A maioria do planejado inicialmente foi executado. Houve apenas 2 histórias abandonadas ao longo do projeto.
 
 ---
+## 7. Apresentação do Software
+
+- Página inicial
+<img width="1920" height="906" alt="{E19ACCD8-C2C8-44BB-81AF-1524A533ABC0}" src="https://github.com/user-attachments/assets/ec06f4a0-62de-4e8c-aad0-a03eb9fbec56" />
+
+
+- Sessão de artigos
+<img width="1919" height="903" alt="{9F9AC63E-BC93-493C-B3B4-08385547C5EB}" src="https://github.com/user-attachments/assets/53315eee-b094-4fec-b82c-131f9c7e730f" />
+
+
+- Artigo com LaTex
+<img width="1920" height="907" alt="{4E081B94-71C0-45E8-BF1F-1006A1AE9462}" src="https://github.com/user-attachments/assets/263976ff-5331-44e4-a114-a996e30ae9c6" />
+
+
+- Filtragem por Tag
+<img width="1920" height="903" alt="{7538CF8E-E3A1-4C40-910F-310E8834B0D6}" src="https://github.com/user-attachments/assets/a8b9fd0d-0758-4ce1-8265-de4c093db692" />
+
+
+- Página de Login/Cadastro
+<img width="376" height="400" alt="{46808D78-736C-42A0-948F-D6DD5288DFEC}" src="https://github.com/user-attachments/assets/5270b1cc-f599-47ea-8ebb-114752cccd14" />
+
+
+- Sistema de UpVote
+<img width="1920" height="906" alt="{E5480824-243E-49DE-B220-22EDD170A860}" src="https://github.com/user-attachments/assets/e51da5cd-662f-47ae-9a8a-501c95200bb0" />
+
+
+---
 
 ## 7. Repositório
 
